@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where to Know - Onboarding</title>
+    <link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <header class="header">
+            <img src="img/logo.png" alt="Logo" class="main-logo">
+        </header>
+
+        <div class="lang-container" id="langContainer">
+            <div class="lang-trigger">
+                <span>English</span>
+                <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 1L5 5L9 1" stroke="#333333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <div class="lang-menu" id="langMenu">
+                <div class="lang-item active">English</div>
+                <div class="lang-item">Chinese</div>
+                <div class="lang-item">Italian</div>
+                <div class="lang-item">German</div>
+            </div>
+        </div>
+
+        <main class="form-content">
+            <div class="progress-info" id="progressInfo">
+                <span class="nav-text left" id="backBtn">Return</span>
+                <span class="page-label" id="pageLabel">Page 1 of 2</span>
+                <span class="nav-text right" id="nextLabel">Next</span>
+            </div>
+            <div class="progress-bar" id="progressBar">
+                <div class="fill" id="progressFill"></div>
+            </div>
+
+            <div id="successMessage" class="success-container">
+                <div class="success-text-group">
+                    <p>Dear client, your request has been successfully submitted.</p>
+                    <p>We will contact you shortly.</p>
+                </div>
+                <img src="img/submit.png" alt="Success" class="success-icon">
+                <p class="success-footer-text">Please exit this survey by closing your web browser window.</p>
+            </div>
+
+            <form class="onboarding-form" id="onboardingForm" autocomplete="off" onsubmit="event.preventDefault();">
+                
+                <div id="step1">
+                    <div class="input-full">
+                        <label>Hotel Name</label>
+                        <input type="text" placeholder="Input name">
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-half">
+                            <label>Country</label>
+                            <div class="custom-dropdown" id="countryDropdown">
+                                <input type="text" class="dropdown-input" placeholder="Select">
+                                <div class="options-list">
+                                    <div class="option-item">United States</div>
+                                    <div class="option-item">United Kingdom</div>
+                                    <div class="option-item">China</div>
+                                    <div class="option-item">Japan</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="input-half">
+                            <label>Area</label>
+                            <div class="custom-dropdown" id="areaDropdown">
+                                <input type="text" class="dropdown-input" placeholder="Select">
+                                <div class="options-list">
+                                    <div class="option-item">New York</div>
+                                    <div class="option-item">London</div>
+                                    <div class="option-item">Paris</div>
+                                    <div class="option-item">Tokyo</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-half">
+                            <label>First Name</label>
+                            <input type="text" placeholder="Input first name">
+                        </div>
+                        <div class="input-half">
+                            <label>Last Name</label>
+                            <input type="text" placeholder="Input last name">
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-half">
+                            <label>Email</label>
+                            <input type="email" placeholder="Input email">
+                        </div>
+                        <div class="input-half">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="Input phone number">
+                        </div>
+                    </div>
+
+                    <div class="footer-actions right-align">
+                        <button type="button" class="submit-btn" id="goNextBtn">Next</button>
+                    </div>
+                </div>
+
+                <div id="step2" style="display: none;">
+                    
+                    <div class="section-group">
+                        <div class="section-header">
+                            <label>OTA</label>
+                            <span class="add-link" id="addOtaBtn">+ Add OTA</span>
+                        </div>
+                        <div class="input-stack" id="otaContainer">
+                            <div class="input-wrapper">
+                                <input type="text" placeholder="Input OTA">
+                                <button type="button" class="delete-btn">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+                                </button>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="text" placeholder="Input OTA">
+                                <button type="button" class="delete-btn">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+                                </button>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="text" placeholder="Input OTA">
+                                <button type="button" class="delete-btn">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-group">
+                        <div class="section-header">
+                            <label>Competitor</label>
+                            <span class="add-link" id="addCompBtn">+ Add competitor</span>
+                        </div>
+                        <div class="input-stack" id="compContainer">
+                            <div class="input-wrapper">
+                                <input type="text" placeholder="Input competitor">
+                                <button type="button" class="delete-btn">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+                                </button>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="text" placeholder="Input competitor">
+                                <button type="button" class="delete-btn">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+                                </button>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="text" placeholder="Input competitor">
+                                <button type="button" class="delete-btn">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="footer-actions center-align" style="gap: 20px;">
+                        <button type="button" class="back-btn" id="step2BackBtn">Back</button>
+                        <button type="submit" class="submit-btn" id="finalSubmitBtn">Submit</button>
+                    </div>
+                </div>
+
+            </form>
+        </main>
+    </div>
+
+    <script src="onboarding.js"></script>
+</body>
+</html>

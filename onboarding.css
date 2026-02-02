@@ -1,0 +1,374 @@
+@font-face {
+    font-family: 'Manrope';
+    src: url('fonts/manrope-regular.otf');
+}
+@font-face {
+    font-family: 'Manrope-Bold';
+    src: url('fonts/manrope-bold.otf');
+}
+@font-face {
+    font-family: 'Satoshi';
+    src: url('fonts/Satoshi-Regular.otf');
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    font-family: 'Manrope', sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.page-wrapper {
+    width: 100%;
+    max-width: 1400px;
+    position: relative;
+    padding-top: 80px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.main-logo {
+    height: 70px;
+}
+
+.lang-container {
+    position: absolute;
+    right: 60px;
+    top: 215px;
+    width: 160px;
+    z-index: 20;
+}
+
+.lang-trigger {
+    border: 1px solid #DEDEDE;
+    border-radius: 4px;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    background: white;
+    transition: border-color 0.2s ease;
+}
+
+.lang-trigger:hover {
+    border-color: #4A90E2;
+}
+
+.chevron-icon {
+    display: block;
+    opacity: 0.6;
+}
+
+.lang-menu {
+    display: none;
+    margin-top: 5px;
+    border: 1px solid #E0E0E0;
+    border-radius: 4px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.lang-item {
+    padding: 10px 15px;
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+}
+
+.lang-item:hover {
+    background: #f8f9fa;
+}
+
+.lang-item.active {
+    background: #E8F0FE;
+    color: #1A1A1A;
+}
+
+.form-content {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 800px;
+}
+
+.progress-info {
+    display: grid;
+    grid-template-columns: 80px 1fr 80px;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #999;
+}
+
+.page-label {
+    text-align: center;
+}
+
+.nav-text {
+    font-family: 'Manrope-Bold', sans-serif;
+    color: #1A1A1A;
+    font-weight: 700;
+}
+
+.nav-text.left {
+    text-align: left;
+    cursor: pointer;
+    visibility: hidden;
+}
+
+.nav-text.right {
+    text-align: right;
+}
+
+.progress-bar {
+    height: 4px;
+    background: #EBEBEB;
+    border-radius: 2px;
+    margin-bottom: 50px;
+}
+
+.fill {
+    width: 50%;
+    height: 100%;
+    background: #4A90E2;
+    transition: width 0.3s ease;
+}
+
+.success-container {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.success-text-group p {
+    font-family: 'Manrope-Bold', sans-serif;
+    font-size: 18px;
+    color: #1A1A1A;
+    margin: 5px 0;
+}
+
+.success-icon {
+    width: 100px;
+    height: auto;
+    margin: 40px 0;
+}
+
+.success-footer-text {
+    font-family: 'Manrope-Bold', sans-serif;
+    font-size: 16px;
+    color: #1A1A1A;
+}
+
+.onboarding-form {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+label {
+    display: block;
+    font-family: 'Manrope-Bold', sans-serif;
+    font-size: 15px;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    color: #353535;
+}
+
+input, select {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #DEDEDE;
+    border-radius: 4px;
+    font-family: 'Satoshi', sans-serif;
+    font-size: 15px;
+    color: #333;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+input::placeholder {
+    color: #BBB;
+}
+
+input:hover, select:hover {
+    border-color: #4A90E2;
+}
+
+input:focus, select:focus {
+    border-color: #4A90E2;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    position: relative;
+}
+
+.input-wrapper input {
+    flex: 1;
+}
+
+.delete-btn {
+    width: 50px;
+    height: 52px;
+    background-color: #F8F9FA;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.2s ease, background-color 0.2s;
+    flex-shrink: 0;
+}
+
+.input-wrapper:hover .delete-btn {
+    opacity: 1;
+}
+
+.delete-btn:hover {
+    background-color: #EEEEEE;
+}
+
+.custom-dropdown {
+    position: relative;
+    width: 100%;
+}
+
+.dropdown-input {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M1 1L5 5L9 1' stroke='%23333333' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 20px center;
+    cursor: pointer;
+}
+
+.options-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #E0E0E0;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    z-index: 100;
+    max-height: 250px;
+    overflow-y: auto;
+    margin-top: 5px;
+}
+
+.options-list.show {
+    display: block;
+}
+
+.option-item {
+    padding: 14px 20px;
+    font-family: 'Satoshi', sans-serif;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+}
+
+.option-item:hover {
+    background-color: #f8f9fa;
+}
+
+.option-item.hidden {
+    display: none;
+}
+
+.input-row {
+    display: flex;
+    gap: 30px;
+}
+
+.input-half {
+    flex: 1;
+}
+
+.section-group {
+    margin-bottom: 25px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.add-link {
+    color: #4A90E2;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+}
+
+.add-link:hover {
+    text-decoration: underline;
+}
+
+.input-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-actions {
+    display: flex;
+    margin-top: 30px;
+    padding-bottom: 100px;
+}
+
+.right-align {
+    justify-content: flex-end;
+}
+
+.center-align {
+    justify-content: center;
+}
+
+.submit-btn {
+    background: #084370;
+    color: white;
+    padding: 14px 70px;
+    border-radius: 4px;
+    border: none;
+    font-family: 'Manrope';
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back-btn {
+    background: transparent;
+    color: #555;
+    border: 1px solid #DEDEDE;
+    padding: 14px 70px;
+    border-radius: 4px;
+    font-family: 'Manrope';
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+    border-color: #4A90E2;
+    color: #4A90E2;
+}
